@@ -1,5 +1,7 @@
 # Ingore database-in-use.json - since it may contain sensitive connection data
-databases/databases-in-use.json
+# Temporarily unchecked so we can correct db setting
+# Ignore if you use sensitive config for MySQL, MongoDB and/or Neo4j
+# databases/databases-in-use.json
 
 # Logs
 logs
